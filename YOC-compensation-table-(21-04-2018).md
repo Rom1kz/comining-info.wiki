@@ -1,4 +1,3 @@
-`account	satoshi`
 
 `AS5jdFb9fYBNj5JnMJv1zeV	166666667`
 
