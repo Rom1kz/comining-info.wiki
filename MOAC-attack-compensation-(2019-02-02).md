@@ -1,4 +1,4 @@
-`account	blocks`
+`account	/ blocks`
 
 "AMwUFah1k8rU26dL8CJ8E2T"	"1"
 "AB5Cbdu77oRfxM9hXeZteJ3"	"1"
